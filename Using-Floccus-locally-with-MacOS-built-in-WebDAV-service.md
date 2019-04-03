@@ -20,10 +20,14 @@ and make a note of the share point, should be "bookmarks" in this case
 
 You are Done configuring WebDAV.
 
+#### Testing your new local WebDAV share
 Now you can test it via finder (cmd-K), cyberduck, whatever. In this example the webdav url would be: https://YOURLOCALHOST:443/webdav/bookmarks
 
 You will get prompted either by the OS or the app to accept the self-signed certificate. If you are using Chrome/Brave (and perhaps other browsers), you will need to access the base URL (and accept the self-signed certificate) of the WebDAV server BEFORE setting up Floccus. See [Access self-signed WebDAV](https://github.com/marcelklehr/floccus/wiki/Enable-Floccus-to-access-WebDAV-servers-with-self-signed-certificates) for more info.
 
-Login to the webdav share using an existing local mac user account (I used a separate non-admin account, not my main one). Then once tested, use these settings (the URL, user, password) in the floccus extension (XBEL in WebDAV mode).
+Login to the WebDAV share using an existing local mac user account (I used a separate non-admin account, not my main one). 
+
+#### Connect Floccus to the local WebDAV Share
+Use the settings you just tested (the full WebDAV URL, user, password) to configure the Floccus extension (XBEL in WebDAV mode). Remember, the steps above use a self-signed certificate (the OS creates) so the Floccus extension won't work unless you've first accessed it via the browser and accepted it. 
 
 Activating WebDAV may enable authenticated WebDAV access to some or all of your user home directory. There is a setting to disable this but I haven't tested that out yet. I think it's: `/etc/wfs/wfs.plist`: Set `SynthesizeSharePointForUserHomeDir` value to `false`. (sourced info from: https://apple.stackexchange.com/questions/314689/how-to-set-up-macos-high-sierra-wfsctl-webdav-to-use-with-an-application-that ).
