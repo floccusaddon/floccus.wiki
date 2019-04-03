@@ -28,6 +28,6 @@ You will get prompted either by the OS or the app to accept the self-signed cert
 Login to the WebDAV share using an existing local mac user account (I used a separate non-admin account, not my main one). 
 
 #### Connect Floccus to the local WebDAV Share
-Use the settings you just tested (the full WebDAV URL, user, password) to configure the Floccus extension (XBEL in WebDAV mode). Remember, the steps above use a self-signed certificate (the OS creates) so the Floccus extension won't work unless you've first accessed it via the browser and accepted it. 
+Use the settings you just tested (the full WebDAV URL, user, password) to configure the Floccus extension (XBEL in WebDAV mode). Remember, the steps above use a self-signed certificate (the OS creates) so the Floccus extension won't work unless you've first accessed the base URL via the browser and accepted the cert. 
 
 Activating WebDAV may enable authenticated WebDAV access to some or all of your user home directory. There is a setting to disable this but I haven't tested that out yet. I think it's: `/etc/wfs/wfs.plist`: Set `SynthesizeSharePointForUserHomeDir` value to `false`. (sourced info from: https://apple.stackexchange.com/questions/314689/how-to-set-up-macos-high-sierra-wfsctl-webdav-to-use-with-an-application-that ).
