@@ -1,20 +1,20 @@
 If you are using MacOS High Sierra or greater you can use the built-in webdav service if you want to store the bookmarks (XBEL files) locally without additional software. It's super easy, just make sure your mac firewall allows incoming connections (You don't need to turn anything on in the preferences/sharing panel). Enter the commands below using the Terminal app.
 
-• Enable webdav
+1) Enable webdav
 `sudo wfsctl start`
 You'll get an error about certificates, but they'll be created automatically.
 
-• [Optional] Have a look that it's running
+   [Optional] Have a look that it's running
 `sudo wfsctl diagnose`
 
-• [Optional] There probably aren't any shares yet, but you can have a look:
+   [Optional] There probably aren't any shares yet, but you can have a look:
 `sudo wfsctl shares`
 
-• Share a folder via WebDAV:
+2) Share a folder via WebDAV:
 `sudo wfsctl share /users/shared/sync/bookmarks`  <br>
 This can be whatever folder you want, just make sure the local mac user account you're going to use for webdav access has read+write access/permissions to this folder/location.
 
-• Now see that the new share is there and says YES in the WebDAV column: 
+   Now see that the new share is there and says YES in the WebDAV column: 
 `sudo wfsctl shares`
 and make a note of the share point, should be "bookmarks" in this case
 
