@@ -1,17 +1,18 @@
-If you are using MacOS High Sierra or greater you can use the built-in webdav service if you want to store the bookmarks locally without additional software. It's super easy, just make sure your mac firewall allows incoming connections (I did NOT need to turn anything on in the preferences/sharing panel). 
+If you are using MacOS High Sierra or greater you can use the built-in webdav service if you want to store the bookmarks (XBEL files) locally without additional software. It's super easy, just make sure your mac firewall allows incoming connections (You don't need to turn anything on in the preferences/sharing panel). 
 
 • Enable webdav
 `sudo wfsctl start`
 You'll get an error about certificates, but they'll be created automatically.
 
-• Have a look that it's running
+• [Optional] Have a look that it's running
 `sudo wfsctl diagnose`
 
-• There probably aren't any shares yet, but you can have a look:
+• [Optional] There probably aren't any shares yet, but you can have a look:
 `sudo wfsctl shares`
 
-• Add a share (whatever folder you want, just make sure the mac user you're going to use for webdav access has rw permissions to this folder).
-`sudo wfsctl share /users/shared/sync/bookmarks`
+• Share a folder via WebDAV:
+`sudo wfsctl share /users/shared/sync/bookmarks`  <br>
+This can be whatever folder you want, just make sure the local mac user account you're going to use for webdav access has read+write access/permissions to this folder/location.
 
 • Now see that the new share is there and says YES in the WebDAV column: 
 `sudo wfsctl shares`
@@ -21,7 +22,7 @@ You are Done configuring WebDAV.
 
 Now you can test it via finder (cmd-K), cyberduck, whatever. In this example the webdav url would be: https://YOURLOCALHOST:443/webdav/bookmarks
 
-You will get prompted either by the OS or the app to accept the self-signed certificate.
+You will get prompted either by the OS or the app to accept the self-signed certificate. If you are using Chrome/Brave (and perhaps other browsers), you will need to access the base URL (and accept the self-signed certificate) of the WebDAV server BEFORE setting up Floccus. See [Access self-signed WebDAV](https://github.com/marcelklehr/floccus/wiki/Enable-Floccus-to-access-WebDAV-servers-with-self-signed-certificates) for more info.
 
 Login to the webdav share using an existing local mac user account (I used a separate non-admin account, not my main one). Then once tested, use these settings (the URL, user, password) in the floccus extension (XBEL in WebDAV mode).
 
