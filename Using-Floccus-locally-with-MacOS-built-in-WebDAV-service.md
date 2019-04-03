@@ -1,4 +1,4 @@
-If you are using MacOS High Sierra or greater you can use the built-in webdav service if you want to store the bookmarks (XBEL files) locally without additional software. It's super easy, just make sure your mac firewall allows incoming connections (You don't need to turn anything on in the preferences/sharing panel). 
+If you are using MacOS High Sierra or greater you can use the built-in webdav service if you want to store the bookmarks (XBEL files) locally without additional software. It's super easy, just make sure your mac firewall allows incoming connections (You don't need to turn anything on in the preferences/sharing panel). Enter the commands below using the Terminal app.
 
 • Enable webdav
 `sudo wfsctl start`
