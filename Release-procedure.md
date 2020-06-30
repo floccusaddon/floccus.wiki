@@ -1,7 +1,7 @@
 1. Assemble CHANGELOG and determine version number
 2. Bump version of
-        * package.json
-        * manifest.json
+      * package.json
+      * manifest.json
 3. Run `npm i && gulp release`
 4. Commit and tag changes as vx.x.x
 5. git push && git push --tags
