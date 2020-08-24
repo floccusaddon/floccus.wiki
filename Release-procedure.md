@@ -5,6 +5,7 @@
 3. Run `npm i && gulp release`
 4. Commit and tag changes as vx.x.x
 5. `git push && git push --tags`
+6. Create github release and upload build
 6. Wait for CI to pass
 7. Merge develop into master: `git checkout master && git merge develop`
 8. `gulp publish` To publish on chrome webstore
