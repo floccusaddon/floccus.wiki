@@ -2,7 +2,7 @@
 2. Bump version of
       * package.json
       * manifest.json
-3. Run `npm i && gulp release`
+3. Run `npm i && gulp release && npx cap sync`
 4. Commit and tag changes as vx.x.x
 5. `git push && git push --tags`
 6. Create github release and upload build
