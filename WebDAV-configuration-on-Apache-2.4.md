@@ -9,3 +9,5 @@ Alias /floccus "${HD_WEBDAV}/sync/browser/floccus/"
   Require valid-user
 </Directory>
 ```
+
+(Courtesy of https://github.com/floccusaddon/floccus/issues/824#issuecomment-968090423)
