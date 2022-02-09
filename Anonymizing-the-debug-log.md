@@ -1,3 +1,5 @@
+This is now possible out of the box in the floccus settings.
+
 ## Using Perl
 
 ```bash
