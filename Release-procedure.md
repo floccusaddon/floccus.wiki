@@ -3,7 +3,7 @@
       * package.json
       * manifest.json
       * android/app/build.gradle (2x)
-3. Run `npm i && gulp release && npx cap sync`
+3. Run `rm -rf dist/js && npm i && gulp release && npx cap sync`
 4. Generate signed APK
 4. Generate signed app bundle for Play store
 4. Commit and tag changes as vx.x.x
