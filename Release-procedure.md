@@ -17,7 +17,7 @@
 10. Submit to Edge Addons
 11. Publish iOS
     1. `npx cap open ios`
-    2. ADjust MARKETING VERSION
+    2. Adjust MARKETING VERSION
     3. Xcode -> Product -> Archive
     4. Distribute app -> Upload to appstoreconnect
     5. Select correct distribution profiles
