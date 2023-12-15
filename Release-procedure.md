@@ -14,7 +14,7 @@
 7. Merge develop into master: `git checkout master && git merge develop`
 8. `gulp publish` To publish on chrome webstore
 9. Submit to AMO: https://addons.mozilla.org/en-US/developers/addon/floccus/versions/submit/
-10. Submit to Edge Addons
+10. Submit to Edge Addons https://partner.microsoft.com/en-us/dashboard/microsoftedge/
 11. Publish iOS
     1. `npx cap open ios`
     2. Adjust MARKETING VERSION
