@@ -22,3 +22,4 @@
     4. Distribute app -> Upload to appstoreconnect
     5. Select correct distribution profiles
     6. Upload
+12. Publish on Google Play (Make available on Open Testing track first)
