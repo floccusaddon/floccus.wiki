@@ -12,7 +12,7 @@
 6. Create github release and upload build
 6. Wait for CI to pass
 7. Merge develop into master: `git checkout master && git merge develop`
-8. `gulp publish` To publish on chrome webstore
+8. Submit to chrome webstore: https://chrome.google.com/webstore/devconsole/?hl=en_US
 9. Submit to AMO: https://addons.mozilla.org/en-US/developers/addon/floccus/versions/submit/
 10. Submit to Edge Addons https://partner.microsoft.com/en-us/dashboard/microsoftedge/
 11. Publish iOS
