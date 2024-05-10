@@ -7,10 +7,11 @@
 3. Run `rm -rf dist/js && npm i && gulp release && npx cap sync`
 4. Generate signed APK
 4. Generate signed app bundle for Play store
-4. Commit and tag changes as vx.x.x
+4. Commit changes as vx.x.x
 5. `git push && git push --tags`
-6. Create github release and upload build
 6. Wait for CI to pass
+6. Tag commit as vx.x.x
+6. Create github release and upload build
 7. Merge develop into master: `git checkout master && git merge develop`
 8. Submit to chrome webstore: https://chrome.google.com/webstore/devconsole/?hl=en_US
 9. Submit to AMO: https://addons.mozilla.org/en-US/developers/addon/floccus/versions/submit/
