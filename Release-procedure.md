@@ -4,7 +4,7 @@
       * manifest.json
       * android/app/build.gradle (2x)
       * ios/App/App/Info.plist (2x)
-3. Run `rm -rf dist/js && npm i && gulp release && npx cap sync`
+3. Run `rm -rf dist/js && npm i && NODE_OPTIONS=--max-old-space-size=8192 gulp release && npx cap sync`
 4. Generate signed APK
 4. Generate signed app bundle for Play store
 4. Commit changes as vx.x.x
