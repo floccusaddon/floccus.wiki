@@ -7,6 +7,8 @@
 3. Run `rm -rf dist/js && npm i && NODE_OPTIONS=--max-old-space-size=8192 gulp release && npx cap sync`
 4. Generate signed APK
 4. Generate signed app bundle for Play store
+4. Test Android App
+4. Test build in Chrome, Firefox
 4. Commit changes as vx.x.x
 5. `git push`
 6. Wait for CI to pass
